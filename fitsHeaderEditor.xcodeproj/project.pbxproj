@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		DBBA3E2C2FEE054700054EBB /* fitsFilterWrapper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = fitsFilterWrapper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DBBA3E2C2FEE054700054EBB /* fitsHeaderEditor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = fitsHeaderEditor.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		DBBA3E2E2FEE054700054EBB /* fitsFilterWrapper */ = {
+		DBBA3E2E2FEE054700054EBB /* fiteHeaderEditor */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = fitsFilterWrapper;
+			path = fiteHeaderEditor;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		DBBA3E232FEE054700054EBB = {
 			isa = PBXGroup;
 			children = (
-				DBBA3E2E2FEE054700054EBB /* fitsFilterWrapper */,
+				DBBA3E2E2FEE054700054EBB /* fiteHeaderEditor */,
 				DBBA3E2D2FEE054700054EBB /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		DBBA3E2D2FEE054700054EBB /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				DBBA3E2C2FEE054700054EBB /* fitsFilterWrapper.app */,
+				DBBA3E2C2FEE054700054EBB /* fitsHeaderEditor.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		DBBA3E2B2FEE054700054EBB /* fitsFilterWrapper */ = {
+		DBBA3E2B2FEE054700054EBB /* fitsHeaderEditor */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = DBBA3E372FEE054800054EBB /* Build configuration list for PBXNativeTarget "fitsFilterWrapper" */;
+			buildConfigurationList = DBBA3E372FEE054800054EBB /* Build configuration list for PBXNativeTarget "fitsHeaderEditor" */;
 			buildPhases = (
 				DBBA3E282FEE054700054EBB /* Sources */,
 				DBBA3E292FEE054700054EBB /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				DBBA3E2E2FEE054700054EBB /* fitsFilterWrapper */,
+				DBBA3E2E2FEE054700054EBB /* fiteHeaderEditor */,
 			);
-			name = fitsFilterWrapper;
+			name = fitsHeaderEditor;
 			packageProductDependencies = (
 			);
 			productName = fitsFilterWrapper;
-			productReference = DBBA3E2C2FEE054700054EBB /* fitsFilterWrapper.app */;
+			productReference = DBBA3E2C2FEE054700054EBB /* fitsHeaderEditor.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = DBBA3E272FEE054700054EBB /* Build configuration list for PBXProject "fitsFilterWrapper" */;
+			buildConfigurationList = DBBA3E272FEE054700054EBB /* Build configuration list for PBXProject "fitsHeaderEditor" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				DBBA3E2B2FEE054700054EBB /* fitsFilterWrapper */,
+				DBBA3E2B2FEE054700054EBB /* fitsHeaderEditor */,
 			);
 		};
 /* End PBXProject section */
@@ -246,9 +246,8 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
@@ -288,9 +287,8 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
@@ -326,7 +324,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		DBBA3E272FEE054700054EBB /* Build configuration list for PBXProject "fitsFilterWrapper" */ = {
+		DBBA3E272FEE054700054EBB /* Build configuration list for PBXProject "fitsHeaderEditor" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				DBBA3E352FEE054800054EBB /* Debug */,
@@ -335,7 +333,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		DBBA3E372FEE054800054EBB /* Build configuration list for PBXNativeTarget "fitsFilterWrapper" */ = {
+		DBBA3E372FEE054800054EBB /* Build configuration list for PBXNativeTarget "fitsHeaderEditor" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				DBBA3E382FEE054800054EBB /* Debug */,
