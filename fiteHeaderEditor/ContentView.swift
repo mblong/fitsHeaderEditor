@@ -23,13 +23,14 @@ struct ResultLine: Identifiable, Sendable {
 struct ContentView: View {
     @State private var pathPrefix: String = ""
     @State private var droppedFileName: String = ""
-    @State private var selectedFilter: String = "NONE"
+    @State private var selectedFilter: String = ""
     @State private var keywordPairs: [KeywordPair] = []
     @State private var results: [ResultLine] = []
     @State private var isRunning: Bool = false
     @State private var isDragging: Bool = false
 
     let filterOptions = [
+        "",
         "NONE",
         "RADIAN",
         "OPTOLONG L-EXTREME",
@@ -42,7 +43,7 @@ struct ContentView: View {
     let scriptPath = "/Users/mblong/Cloud-Drive/astro/commonMacros/addFitsKeyword.py"
 
     var hasOperations: Bool {
-        if selectedFilter != "NONE" { return true }
+        if !selectedFilter.isEmpty { return true }
         return keywordPairs.contains {
             !$0.keyword.trimmingCharacters(in: .whitespaces).isEmpty &&
             !$0.value.trimmingCharacters(in: .whitespaces).isEmpty
@@ -75,8 +76,8 @@ struct ContentView: View {
                 Text("Filter:")
                     .frame(width: 82, alignment: .trailing)
                 Picker("", selection: $selectedFilter) {
-                    ForEach(filterOptions, id: \.self) {
-                        Text($0).tag($0)
+                    ForEach(filterOptions, id: \.self) { option in
+                        Text(option.isEmpty ? "— no change —" : option).tag(option)
                     }
                 }
                 .pickerStyle(.menu)
@@ -252,7 +253,7 @@ struct ContentView: View {
     func runScript() {
         var operations: [(keyword: String, value: String)] = []
 
-        if selectedFilter != "NONE" {
+        if !selectedFilter.isEmpty {
             operations.append((keyword: "FILTER", value: selectedFilter))
         }
         for pair in keywordPairs {

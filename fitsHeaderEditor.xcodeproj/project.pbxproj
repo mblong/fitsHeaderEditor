@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		DBE803D32FF30BEE00A59447 /* addFitsKeyword.py in Resources */ = {isa = PBXBuildFile; fileRef = DBE803D22FF30BEE00A59447 /* addFitsKeyword.py */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		DBBA3E2C2FEE054700054EBB /* fitsHeaderEditor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = fitsHeaderEditor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DBE803D22FF30BEE00A59447 /* addFitsKeyword.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = addFitsKeyword.py; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +37,7 @@
 		DBBA3E232FEE054700054EBB = {
 			isa = PBXGroup;
 			children = (
+				DBE803D22FF30BEE00A59447 /* addFitsKeyword.py */,
 				DBBA3E2E2FEE054700054EBB /* fiteHeaderEditor */,
 				DBBA3E2D2FEE054700054EBB /* Products */,
 			);
@@ -109,6 +115,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DBE803D32FF30BEE00A59447 /* addFitsKeyword.py in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
